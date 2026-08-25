@@ -323,6 +323,6 @@ function GetMap3()
   function go()
   {
     var url=document.getElementById("username").value;
-     window.location="http://127.0.0.1:81/projetweb/chauffeur/consulter.php?iduser="+url; 
+     window.location="http://localhost/tawsila/chauffeur/consulter.php?iduser="+url; 
   }
 </script>

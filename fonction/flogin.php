@@ -16,17 +16,17 @@ session_start();
      {
       $_SESSION["username"]=$rows['iduser'];
       //echo $_SESSION["username"];
-      header("location: http://127.0.0.1:81/projetweb/chauffeur/pagep.php");
+      header("location: http://localhost/tawsila/chauffeur/pagep.php");
      }
      else
      {
       
-      header("location: http://127.0.0.1:81/projetweb/chauffeur/login.php?er=1");
+      header("location: http://localhost/tawsila/chauffeur/login.php?er=1");
      }
    }
    else
    {  
-      header("location: http://127.0.0.1:81/projetweb/chauffeur/login.php?ep=1");
+      header("location: http://localhost/tawsila/chauffeur/login.php?ep=1");
    }
 }
 ?>

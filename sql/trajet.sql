@@ -7,4 +7,4 @@ CREATE TABLE `trajet` (
   `drop_long` varchar(45) DEFAULT NULL,
   `date_depart` varchar(45) DEFAULT NULL,
   PRIMARY KEY (`idtrajet`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;

@@ -1,6 +1,5 @@
 <?php 
 session_start();
-include("session.php");
 include("condb.php");
 $name=mysqli_real_escape_string( $conn,htmlspecialchars($_POST['user_name']));
 $fname=mysqli_real_escape_string( $conn,htmlspecialchars($_POST['user_fname']));
